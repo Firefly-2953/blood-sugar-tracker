@@ -3,13 +3,17 @@ import { Header } from './Header';
 
 type AppLayoutProps = {
   children: ReactNode;
+  navigation?: ReactNode;
 };
 
-export function AppLayout({ children }: AppLayoutProps) {
+export function AppLayout({ children, navigation }: AppLayoutProps) {
   return (
-    <div className="app-shell">
-      <Header />
-      <main className="app-main">{children}</main>
+    <div className="page-shell">
+      <div className="mobile-app-shell">
+        <Header />
+        <main className="app-main">{children}</main>
+        {navigation}
+      </div>
     </div>
   );
 }
