@@ -47,7 +47,7 @@ export function GlucoseTrendChart({ readings }: GlucoseTrendChartProps) {
 
       {trendPoints.length > 0 ? (
         <div className="chart-frame">
-          <ResponsiveContainer width="100%" height={238}>
+          <ResponsiveContainer width="100%" height="100%">
             <LineChart
               data={trendPoints}
               margin={{ top: 14, right: 22, bottom: 18, left: -12 }}

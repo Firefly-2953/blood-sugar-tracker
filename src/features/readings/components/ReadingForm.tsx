@@ -97,11 +97,13 @@ export function ReadingForm({ onAddReading }: ReadingFormProps) {
 
   return (
     <section className="form-section" aria-labelledby="form-title">
-      <div className="section-heading">
-        <h2 id="form-title">Add Reading</h2>
-      </div>
-
       <form className="reading-form" onSubmit={handleSubmit} noValidate>
+        <div className="quick-log-header">
+          <p className="eyebrow">LOG READING</p>
+          <h2 id="form-title">New Glucose Entry</h2>
+          <p>Add a reading with meal context, notes, and food tags.</p>
+        </div>
+
         <div className="form-grid">
           <label className="form-field">
             <span>Glucose Value</span>
